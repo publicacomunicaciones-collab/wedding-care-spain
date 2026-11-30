@@ -37,6 +37,7 @@ export default function Contact({ preview = false }: ContactProps) {
             </p>
 
             <div className="space-y-8">
+              <a href="https://wa.me/34632476557" target="_blank" rel="noopener noreferrer" className="inline-block px-6 py-3 bg-rose-600 text-white rounded-xl">WhatsApp</a>
               <div className="flex items-center gap-6">
                 <div className="w-12 h-12 rounded-full bg-rose-50 flex items-center justify-center text-rose-500">
                   <Phone size={24} />
@@ -135,6 +136,38 @@ export default function Contact({ preview = false }: ContactProps) {
                 </div>
               </div>
 
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <label htmlFor="contact-venue" className="block text-xs font-bold text-stone-500 uppercase tracking-widest mb-2">{t('fields.venue')}</label>
+                  <input id="contact-venue" name="venue" type="text"  className="w-full bg-white border border-stone-200 px-4 py-3 rounded-lg" />
+                </div>
+                <div>
+                  <label htmlFor="contact-children" className="block text-xs font-bold text-stone-500 uppercase tracking-widest mb-2">{t('fields.children')}</label>
+                  <input id="contact-children" name="children" type="number" min="1" step="1" className="w-full bg-white border border-stone-200 px-4 py-3 rounded-lg" />
+                </div>
+                <div>
+                  <label htmlFor="contact-ages" className="block text-xs font-bold text-stone-500 uppercase tracking-widest mb-2">{t('fields.ages')}</label>
+                  <input id="contact-ages" name="ages" type="text"  className="w-full bg-white border border-stone-200 px-4 py-3 rounded-lg" />
+                </div>
+                <div>
+                  <label htmlFor="contact-hours" className="block text-xs font-bold text-stone-500 uppercase tracking-widest mb-2">{t('fields.hours')}</label>
+                  <input id="contact-hours" name="hours" type="text"  className="w-full bg-white border border-stone-200 px-4 py-3 rounded-lg" />
+                </div>
+                <div>
+                  <label htmlFor="contact-outdoor" className="block text-xs font-bold text-stone-500 uppercase tracking-widest mb-2">{t('fields.outdoor')}</label>
+                  <select id="contact-outdoor" name="outdoor" className="w-full bg-white border border-stone-200 px-4 py-3 rounded-lg">
+                    <option value="">{t('fields.choose')}</option>
+                    {((t('fields.outdoorOptions', {returnObjects:true}) as string[])).map((label, i) => <option key={i} value={["yes","no","unknown"][i]}>{label}</option>)}
+                  </select>
+                </div>
+                <div>
+                  <label htmlFor="contact-source" className="block text-xs font-bold text-stone-500 uppercase tracking-widest mb-2">{t('fields.source')}</label>
+                  <select id="contact-source" name="source" className="w-full bg-white border border-stone-200 px-4 py-3 rounded-lg">
+                    <option value="">{t('fields.choose')}</option>
+                    {((t('fields.sourceOptions', {returnObjects:true}) as string[])).map((label, i) => <option key={i} value={["google","bodas.net","instagram","venue","wedding_planner","referral","other"][i]}>{label}</option>)}
+                  </select>
+                </div>
+              </div>
               <div className="mb-8">
                 <label htmlFor="contact-form-message" className="block text-xs font-bold text-stone-500 uppercase tracking-widest mb-2">{t('message')}</label>
                 <textarea
