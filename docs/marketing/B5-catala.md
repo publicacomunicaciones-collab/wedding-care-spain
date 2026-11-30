@@ -87,3 +87,42 @@ Resolem els dubtes més habituals sobre el nostre servei de cura infantil per a 
 
 ## Proposta tècnica (no implementada)
 Afegir ca a Lang, recursos i18next i PAGES per a les tres rutes. Limitar els alternates ca a pàgines amb traducció real; x-default continua apuntant a ES. Ampliar el selector ES/EN/CA; per a pàgines no traduïdes, oferir només els idiomes disponibles o una navegació explícita a la home catalana. Generar sitemap i prerender a partir de rutes existents (35 en total), sense modificar les URLs ES/EN. Revisar la traducció dels testimonis de la home abans de publicar i conservar-ne originals, noms i context. No activar /ca fins que els textos de testimonis i tots els JSON necessaris estiguin revisats.
+
+
+## Testimonis — traducció íntegra per a revisió
+
+**El que diuen les parelles**
+Experiències de famílies i professionals que han confiat en la nostra feina, incloses les de la nostra trajectòria anterior a WeddingCare.
+Parelles · Professionals · Veure tots els testimonis.
+
+### Berta & Roger — Masía Can Calopa, Vallvidrera
+Full Wedding · Edats: 2, 5 i 8 anys
+
+«El que més ens treia la son era la Lucía, la petita de 2 anys: no feia la migdiada fora de casa. Una de les cuidadores va venir a casa dues vegades abans del casament només perquè s'hi familiaritzés. El dia del casament va fer la migdiada al racó. Nosaltres vam poder ballar el ball de pare i filla amb tranquil·litat. Això no té preu.»
+
+### Laia & Pol — Bodega Raventós i Blanc, Penedès
+Premium · Edats: 4, 6, 7, 9 i 11 anys
+
+«Teníem cinc cosins d'entre 4 i 11 anys. Ens preocupava que els grans s'avorrissin i els petits se sentissin exclosos. Van muntar un programa per franges d'edat amb moments compartits: gimcana de raïm, taller de corones, recerca del tresor entre les bótes. Els grans ajudaven els petits. Va ser un casament al 100%.»
+
+### Joana & Marc — Cala Jóncols, Costa Brava
+Full Wedding · Edats: 3, 6, 7 i 9 anys
+
+«Ens vam casar en una cala amb 14 infants; molts eren de fora i no es coneixien. Les cuidadores van organitzar jocs a la platja, un taller de petxines i una recerca del tresor per les roques. Van fer pinya durant la primera hora. Les fotos dels infants corrent per la sorra són de les que més ens agraden del reportatge. I els pares vam poder gaudir de la posta de sol en pau.»
+
+### Marta & Carles — Castell de Tamarit, Tarragona
+Full Wedding · Edats: 10 i 12 anys
+
+«Els nostres fills tenen 10 i 12 anys, l'edat difícil en què ja no volen jocs de pintar però tampoc quedar-se amb els grans tota la nit. Els vam proposar Wedding Care gairebé amb vergonya, pensant que s'hi negarien. Els va encantar: taller de fotografia, gimcana nocturna amb llanternes pel castell i el seu propi sopar secret. En acabar ens van dir: “ha estat la millor nit de la nostra vida”.»
+
+### Ainoa & Dani — Masia El Castell de Ciuret, Osona
+Essential · Edats: 4 i 6 anys
+
+«Casament petit de cap de setmana, amb cerimònia a la tarda i un còctel llarg. Vam contractar l'Essential perquè els infants estiguessin entretinguts només durant aquelles hores. Va ser perfecte: 3 hores, una cuidadora, un parell de tallers i berenar. Els nostres nebots encara parlen de “la senyo del taller de galetes”. I a nosaltres ens va alliberar just per al moment més important del dia.»
+
+### Alba Rovira — Alba & Co. Wedding Planner · Mallorca
+Proveïdor col·laborador · Recomanació professional (B2B)
+
+«Com a wedding planner, recomano Wedding Care a totes les meves parelles que celebren amb infants. Són un equip en què sé que puc confiar al 100%: arriben amb temps, munten un espai preciós adaptat al lloc de celebració, les cuidadores són encantadores amb els petits i amb els pares, i la comunicació durant l'esdeveniment és impecable. Per a mi són un proveïdor de referència.»
+
+Textos traduïts dels originals en castellà, no testimonis nous. Conservar les atribucions i revisar l'autorització de publicació de les traduccions abans d'activar el català.
