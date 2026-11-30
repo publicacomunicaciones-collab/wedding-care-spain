@@ -21,5 +21,28 @@
     "custom": "Solicitud Personalizada"
   },
   "submit": "SOLICITAR DISPONIBILIDAD",
-  "successMessage": "¡Gracias! Nos pondremos en contacto contigo en breve con tu presupuesto personalizado."
+  "successMessage": "¡Gracias! Nos pondremos en contacto contigo en breve con tu presupuesto personalizado.",
+  "fields": {
+    "venue": "Lugar de celebración o municipio",
+    "children": "Número de niños",
+    "ages": "Edades aproximadas",
+    "hours": "Horario del servicio",
+    "outdoor": "¿Es al aire libre?",
+    "source": "¿Cómo nos has conocido?",
+    "choose": "Selecciona una opción",
+    "outdoorOptions": [
+      "Sí",
+      "No",
+      "No lo sé"
+    ],
+    "sourceOptions": [
+      "Google",
+      "Bodas.net",
+      "Instagram",
+      "Venue",
+      "Wedding planner",
+      "Recomendación",
+      "Otro"
+    ]
+  }
 }

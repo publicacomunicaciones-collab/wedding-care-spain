@@ -21,5 +21,28 @@
     "custom": "Custom Request"
   },
   "submit": "REQUEST AVAILABILITY",
-  "successMessage": "Thank you! We will contact you shortly with your custom quote."
+  "successMessage": "Thank you! We will contact you shortly with your custom quote.",
+  "fields": {
+    "venue": "Venue or town",
+    "children": "Number of children",
+    "ages": "Approximate ages",
+    "hours": "Service hours",
+    "outdoor": "Is it outdoors?",
+    "source": "How did you hear about us?",
+    "choose": "Select an option",
+    "outdoorOptions": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "sourceOptions": [
+      "Google",
+      "Bodas.net",
+      "Instagram",
+      "Venue",
+      "Wedding planner",
+      "Recommendation",
+      "Other"
+    ]
+  }
 }

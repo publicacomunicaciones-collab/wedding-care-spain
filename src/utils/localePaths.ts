@@ -1,3 +1,4 @@
+import { blogPostsMeta } from '../data/blogPosts';
 export type Lang = 'es' | 'en';
 
 export type PageKey = 'home' | 'services' | 'about' | 'testimonials' | 'faq' | 'contact' | 'blog';
@@ -23,7 +24,8 @@ export function pagePath(key: PageKey, lang: Lang): string {
 }
 
 export function blogArticlePath(slug: string, lang: Lang): string {
-  return lang === 'en' ? `/en/blog/${slug}` : `/blog/${slug}`;
+  const post = blogPostsMeta.find(p => p.slug === slug || p.slugEn === slug);
+  return lang === 'en' ? `/en/blog/${post?.slugEn ?? slug}` : `/blog/${post?.slug ?? slug}`;
 }
 
 export function getLangFromPath(pathname: string): Lang {

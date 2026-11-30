@@ -84,7 +84,7 @@ const BlogArticlePage: React.FC = () => {
     body: translatedPosts[meta.id].body,
   }));
 
-  const article = slug ? blogPosts.find((post) => post.slug === slug) : null;
+  const article = slug ? blogPosts.find((post) => (lang === 'en' ? post.slugEn : post.slug) === slug) : null;
 
   useDocumentMeta(
     article ? `${article.title} | WeddingCare Barcelona` : t('blogArticle:notFoundTitle'),

@@ -19,6 +19,7 @@ interface ServicesProps {
 }
 
 export default function Services({ preview = false }: ServicesProps) {
+  const Heading = preview ? 'h2' : 'h1';
   const { t } = useTranslation('services');
   const navigate = useNavigate();
   const location = useLocation();
@@ -38,10 +39,10 @@ export default function Services({ preview = false }: ServicesProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="font-sans font-extralight text-4xl md:text-6xl mb-6 text-white">
+            <Heading className="font-sans font-extralight text-4xl md:text-6xl mb-6 text-white">
               {t('heading1')}
               <span className="font-display italic text-rose-300 ml-3">{t('heading2')}</span>
-            </h2>
+            </Heading>
             <p className="text-stone-400 text-lg max-w-2xl mx-auto">
               {t('subtext')}
             </p>

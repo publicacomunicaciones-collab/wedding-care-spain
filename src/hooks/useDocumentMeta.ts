@@ -1,6 +1,11 @@
-import { useEffect } from 'react';
+import { seoMetadata } from '../data/seoMetadata';
+import { blogPostsMeta } from '../data/blogPosts';
+import { PAGES, getLangFromPath } from '../utils/localePaths';
+import { createContext, useContext, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { getAlternatePath } from '../utils/localePaths';
+
+export const PrerenderMetaContext = createContext<((title: string, description: string) => void) | null>(null);
 
 const SITE_URL = 'https://wedding-care.com';
 
@@ -27,6 +32,14 @@ function upsertLink(selector: string, attrs: Record<string, string>): void {
  */
 export function useDocumentMeta(title: string, description: string) {
   const location = useLocation();
+  const lang = getLangFromPath(location.pathname);
+  const namespace = Object.entries(PAGES).find(([, paths]) => paths[lang] === location.pathname)?.[0];
+  const post = blogPostsMeta.find(p => location.pathname === (lang === 'en' ? '/en/blog/' + p.slugEn : '/blog/' + p.slug));
+  const key = lang + ':' + (post ? 'article:' + post.id : namespace === 'testimonials' ? 'testimonials' : namespace);
+  const metadata = seoMetadata[key];
+  if (metadata) [title, description] = metadata;
+  const capture = useContext(PrerenderMetaContext);
+  capture?.(title, description);
 
   useEffect(() => {
     document.title = title;

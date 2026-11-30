@@ -15,6 +15,7 @@ interface FAQProps {
 }
 
 export default function FAQ({ preview = false }: FAQProps) {
+  const Heading = preview ? 'h2' : 'h1';
   const { t } = useTranslation('faq');
   const navigate = useNavigate();
   const location = useLocation();
@@ -36,10 +37,10 @@ export default function FAQ({ preview = false }: FAQProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="font-sans font-extralight text-4xl md:text-6xl mb-6 text-stone-900">
+            <Heading className="font-sans font-extralight text-4xl md:text-6xl mb-6 text-stone-900">
               {t('heading1')}
               <span className="font-display italic text-rose-500 ml-3">{t('heading2')}</span>
-            </h2>
+            </Heading>
             <p className="text-stone-500 text-lg max-w-2xl mx-auto">
               {t('subtext')}
             </p>

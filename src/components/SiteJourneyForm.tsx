@@ -83,7 +83,6 @@ export default function SiteJourneyForm({
     <form
       name={FORM_NAME}
       method="POST"
-      data-netlify="true"
       onSubmit={handleSubmit}
       className={className}
     >
