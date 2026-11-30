@@ -17,9 +17,11 @@ const descriptions = new Set();
 for (const path of paths) {
   const page = await render(path);
   if (!page.title || !page.description || !/<h1(?:\s|>)/.test(page.html)) throw new Error('Missing SEO data: ' + path);
+  if (page.title.length > 60 || page.description.length > 155) throw new Error('SEO length exceeded: ' + path);
+  if ((page.html.match(/<h1(?:\s|>)/g) || []).length !== 1) throw new Error('Expected exactly one H1: ' + path);
   if (titles.has(page.title)) throw new Error('Duplicate title: ' + path);
   titles.add(page.title);
-  if (descriptions.has(page.description)) console.warn('Repeated description: ' + path);
+  if (descriptions.has(page.description)) throw new Error('Repeated description: ' + path);
   descriptions.add(page.description);
   // Static content must remain readable without waiting for motion animations.
   // The client continues to mount normally and retains the original interactions.
