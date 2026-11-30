@@ -11,6 +11,7 @@ interface ContactProps {
 }
 
 export default function Contact({ preview = false }: ContactProps) {
+  const Heading = preview ? 'h2' : 'h1';
   const { t } = useTranslation('contact');
   const navigate = useNavigate();
   const location = useLocation();
@@ -27,10 +28,10 @@ export default function Contact({ preview = false }: ContactProps) {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="font-sans font-light text-stone-900 text-4xl md:text-5xl mb-8">
+            <Heading className="font-sans font-light text-stone-900 text-4xl md:text-5xl mb-8">
               {t('heading1')}
               <span className="font-display italic text-rose-500 block">{t('heading2')}</span>
-            </h2>
+            </Heading>
             <p className="text-stone-600 text-lg mb-12">
               {t('intro')}
             </p>

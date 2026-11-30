@@ -257,12 +257,12 @@ const ScrollExpandMedia = ({
                   textBlend ? 'mix-blend-difference' : 'mix-blend-normal'
                 }`}
               >
-                <motion.h2
+                <motion.h1
                   className='font-sans font-extralight text-4xl md:text-5xl lg:text-6xl text-white transition-none drop-shadow-lg'
                   style={{ transform: `translateX(-${textTranslateX}vw)` }}
                 >
                   {title}
-                </motion.h2>
+                </motion.h1>
                 <motion.h2
                   className='font-display italic text-4xl md:text-5xl lg:text-6xl text-center text-rose-200 transition-none drop-shadow-lg'
                   style={{ transform: `translateX(${textTranslateX}vw)` }}

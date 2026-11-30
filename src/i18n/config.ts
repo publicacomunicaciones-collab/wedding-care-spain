@@ -33,7 +33,7 @@ import testimonialsEs from './locales/es/testimonials.json';
 // LocaleSync.tsx): /en/... is English, everything else is Spanish.
 // Read it directly here so the very first render already uses the
 // right language, with no flash of the wrong locale.
-const initialLng = window.location.pathname.startsWith('/en') ? 'en' : 'es';
+const initialLng = typeof window !== 'undefined' && window.location.pathname.startsWith('/en') ? 'en' : 'es';
 
 i18n.use(initReactI18next).init({
   resources: {
@@ -69,6 +69,7 @@ i18n.use(initReactI18next).init({
     },
   },
   lng: initialLng,
+  initImmediate: false,
   fallbackLng: 'es',
   defaultNS: 'common',
   interpolation: { escapeValue: false },

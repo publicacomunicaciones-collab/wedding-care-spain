@@ -12,9 +12,8 @@ import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import LocaleSync from './components/LocaleSync';
 
-export default function App() {
+export function AppRoutes() {
   return (
-    <BrowserRouter>
       <div className="min-h-screen overflow-x-hidden">
         <LocaleSync />
         <ScrollToTop />
@@ -42,6 +41,9 @@ export default function App() {
         </Routes>
         <Footer />
       </div>
-    </BrowserRouter>
   );
+}
+
+export default function App() {
+  return <BrowserRouter><AppRoutes /></BrowserRouter>;
 }

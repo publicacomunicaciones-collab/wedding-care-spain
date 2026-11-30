@@ -19,6 +19,7 @@ interface AboutProps {
 }
 
 export default function About({ preview = false }: AboutProps) {
+  const Heading = preview ? 'h2' : 'h1';
   const { t } = useTranslation('about');
   const navigate = useNavigate();
   const location = useLocation();
@@ -38,10 +39,10 @@ export default function About({ preview = false }: AboutProps) {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="font-sans font-light text-stone-900 text-4xl md:text-5xl mb-8">
+            <Heading className="font-sans font-light text-stone-900 text-4xl md:text-5xl mb-8">
               {t('heading1')}
               <span id="about-accent-v7n2m9x1" className="font-display italic text-rose-500 block">{t('heading2')}</span>
-            </h2>
+            </Heading>
             <p className="text-stone-600 text-lg leading-relaxed mb-6">
               {t('paragraph1')}
             </p>

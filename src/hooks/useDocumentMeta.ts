@@ -1,6 +1,8 @@
-import { useEffect } from 'react';
+import { createContext, useContext, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { getAlternatePath } from '../utils/localePaths';
+
+export const PrerenderMetaContext = createContext<((title: string, description: string) => void) | null>(null);
 
 const SITE_URL = 'https://wedding-care.com';
 
@@ -27,6 +29,8 @@ function upsertLink(selector: string, attrs: Record<string, string>): void {
  */
 export function useDocumentMeta(title: string, description: string) {
   const location = useLocation();
+  const capture = useContext(PrerenderMetaContext);
+  capture?.(title, description);
 
   useEffect(() => {
     document.title = title;
