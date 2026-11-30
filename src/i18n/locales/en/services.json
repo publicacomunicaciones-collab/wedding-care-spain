@@ -51,5 +51,10 @@
         "Full day & overnight options"
       ]
     }
+  },
+  "travel": {
+    "heading": "Travel fees",
+    "details": "Barcelona metropolitan area: free. Outside the metropolitan area, up to 50 km: €40; over 50 and up to 100 km: €70; over 100 km: please enquire.",
+    "note": "Distance from Sants, Barcelona. Fees exclude VAT; travel is confirmed in your quote."
   }
 }

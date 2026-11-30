@@ -1,3 +1,4 @@
+import AnalyticsConsent from './components/AnalyticsConsent';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import HomePage from './pages/HomePage';
 import BlogPage from './pages/BlogPage';
@@ -40,6 +41,7 @@ export function AppRoutes() {
           <Route path="/en/blog/:slug" element={<BlogArticlePage />} />
         </Routes>
         <Footer />
+        <AnalyticsConsent />
       </div>
   );
 }

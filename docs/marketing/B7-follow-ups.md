@@ -26,4 +26,4 @@ Hi [name]! Just checking whether you're still considering childcare for your wed
 ### Review +48 hours after actual service
 Hi [name]! Thank you for trusting us with childcare at your celebration. We hope you had a wonderful day. If you'd like to share your honest experience, you can leave a review on Google [link] or Bodas.net [link]. Your feedback helps us improve and helps other families discover us. Thank you!
 
-Pending: travel policy before final quotes; actual review links before sending. Never offer incentives for reviews.
+Approved travel policy: Barcelona metropolitan area free; outside it up to 50 km €40, over 50–100 km €70, over 100 km by quote. Distance from Sants; fees before VAT. Pending: actual review links before sending. Never offer incentives for reviews.
