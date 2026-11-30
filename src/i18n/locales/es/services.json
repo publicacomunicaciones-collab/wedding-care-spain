@@ -51,5 +51,10 @@
         "Opciones de día completo y pernocta"
       ]
     }
+  },
+  "travel": {
+    "heading": "Desplazamientos",
+    "details": "Área metropolitana de Barcelona: sin coste. Fuera del área metropolitana, hasta 50 km: 40 €; más de 50 y hasta 100 km: 70 €; más de 100 km: consultar.",
+    "note": "Distancia desde Sants, Barcelona. Importes antes de IVA; confirmamos el desplazamiento en tu presupuesto."
   }
 }

@@ -1,3 +1,4 @@
+import { trackEvent } from '../utils/analytics';
 import React, { useState, FormEvent, ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -54,6 +55,7 @@ export default function SiteJourneyForm({
       if (!res.ok) throw new Error('Submission failed');
 
       setStatus('success');
+      trackEvent('generate_lead');
       form.reset();
       onSuccess?.();
     } catch (err) {

@@ -136,6 +136,7 @@ export default function Services({ preview = false }: ServicesProps) {
           </div>
         )}
       </div>
+      {!preview && <div className="max-w-4xl mx-auto px-6 pb-8 text-center text-stone-200"><h2 className="text-xl font-medium mb-3">{t('travel.heading')}</h2><p>{t('travel.details')}</p><p className="mt-2 text-sm">{t('travel.note')}</p></div>}
     </section>
   );
 }

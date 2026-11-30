@@ -44,7 +44,8 @@ export default function Footer() {
             <h4 className="text-white font-medium mb-6 uppercase text-xs tracking-widest">{t('location')}</h4>
             <p className="text-sm mb-2 text-white">{t('locationLine1')}</p>
             <p className="text-sm mb-4 text-white">{t('locationLine2')}</p>
-            <p className="text-sm text-rose-400">+34 632 47 65 57</p>
+            <a href="tel:+34632476557" className="text-sm text-rose-400">+34 632 47 65 57</a>
+            <a href="mailto:hola@wedding-care.com" className="block mt-2 text-sm text-rose-400">hola@wedding-care.com</a>
             <a href="https://wa.me/34632476557" target="_blank" rel="noopener noreferrer" className="inline-block mt-3 text-sm text-rose-400 hover:text-white">WhatsApp</a>
           </div>
         </div>
